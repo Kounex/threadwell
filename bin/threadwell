@@ -120,7 +120,7 @@ def child_env(extra=None):
 
 
 def agy_model():
-    return CFG.get("models", {}).get("antigravity") or "gemini-4-carbon-high"
+    return CFG.get("models", {}).get("antigravity") or "gemini-4-neon-high"
 
 
 def agy_stdin(prompt):
